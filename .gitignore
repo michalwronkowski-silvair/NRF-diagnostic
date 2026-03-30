@@ -1,0 +1,19 @@
+# PowerShell
+*.ps1xml
+
+# Logs
+*.log
+
+# Captures
+*.pcap
+*.pcapng
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+
+# Temporary
+*.tmp
